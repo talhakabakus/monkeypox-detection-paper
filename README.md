@@ -84,4 +84,4 @@ Claude (Anthropic) was used to help write and debug the code. All experiments we
 
 ## Licence and citation
 
-Please cite the paper if you use this code. Licence: to be added by the authors.
+Please cite the paper if you use this code. The code is released under the MIT Licence (see `LICENSE`). The datasets keep their own licences.
